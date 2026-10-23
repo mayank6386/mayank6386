@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mayank6386&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</p>
+
 
 <h1 align="center">Hi 👋, I'm Mayank Mishra</h1>
 
