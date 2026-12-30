@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Mayank Mishra, Java full stack developer, with an animated 3D view of his stack" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2A44&height=220&section=header&text=Mayank%20Mishra&fontSize=54&fontColor=D4A853&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20and%20AI%20Enthusiast&descSize=18&descAlignY=60" width="100%" alt="Mayank Mishra, Java Full Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=D4A853&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;React+%7C+Next.js+Developer;AI+Application+Developer;Open+Source+Enthusiast" alt="Roles: Java, Spring Boot, React, Next.js and AI developer" />
 
@@ -58,13 +58,14 @@ I build scalable software, solve DSA problems and explore modern software archit
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph" />
-
 <img src="https://streak-stats.demolab.com?user=mayank6386&background=0D1117&border=30363D&stroke=30363D&ring=D4A853&fire=D4A853&currStreakLabel=D4A853&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" width="70%" alt="GitHub contribution streak" />
 
 <br/>
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mayank6386&theme=github_dark" width="42%" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mayank6386&theme=github_dark" width="42%" alt="Commits per language" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayank6386&bg_color=0D1117&color=E6EDF3&line=D4A853&point=E6EDF3&area=true&area_color=D4A853&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F2A44&height=120&section=footer" width="100%" alt="" />
 
